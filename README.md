@@ -67,7 +67,7 @@ Each session file will be named to match its associated device/node name in the 
 
 - Activate the virtual environment:
 
-        ./venv/Scripts/activate
+        .\venv\Scripts\Activate.ps1
 
 - Install the necessary Python packages for the virtual environment:
 
