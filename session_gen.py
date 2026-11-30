@@ -170,7 +170,7 @@ def validate_settings_get_token(cml_user, cml_pass, cml_server):
             headers=headers,
             data=payload,
             verify=False,
-            timeout=3,
+            timeout=30,
         )
         authenticate_response.raise_for_status()
         authenticate_status_code = str(authenticate_response.status_code)
